@@ -22,7 +22,7 @@ RUN set -eux; \
     git clone --depth 1 --branch "${FRESHRSS_VERSION}" https://github.com/FreshRSS/FreshRSS.git /var/www/FreshRSS; \
     sed -ri "\#disable_update#s#^.*#\t'disable_update' => true,#" /var/www/FreshRSS/config.default.php; \
     install -d /opt/notices; \
-    install -m 0644 /var/www/FreshRSS/LICENSE /opt/notices/LICENSE; \
+    install -m 0644 /var/www/FreshRSS/LICENSE.txt /opt/notices/LICENSE.txt; \
     rm -rf /var/www/FreshRSS/.git /var/www/FreshRSS/tests /var/www/FreshRSS/Docker
 
 # ---- Stage 2: hardened, rootless PHP 8.4 + Apache runtime ------------------
