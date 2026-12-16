@@ -10,9 +10,8 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 - Verified components: FreshRSS `1.31.0`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
-- CVEs resolved since previous scan: `CVE-2026-139310`, `CVE-2026-99906`.
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/freshrss@sha256:69ee606324d12e854858ce3bde84f9cc2cd6b264c41085f84420f218e06e8aff` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (65 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/freshrss@sha256:f28752e0363cc168464566fcf74d9a8a5865d281d97abb04c6c01a4e3fd53923` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [1.31.0] - 2026-12-15
 
 ### Automated Daily Build
