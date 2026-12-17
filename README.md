@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 200.9 MB, arm64: 193.5 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/freshrss@sha256:f28752e0363cc168464566fcf74d9a8a5865d281d97abb04c6c01a4e3fd53923` |
-| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:f28752e0363cc168464566fcf74d9a8a5865d281d97abb04c6c01a4e3fd53923` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:f28752e0363cc168464566fcf74d9a8a5865d281d97abb04c6c01a4e3fd53923` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/freshrss@sha256:012d76ba05f3516cd05a429b15de6b539aee1d1da81fefe65e603f7d42b7f8a5` |
+| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:012d76ba05f3516cd05a429b15de6b539aee1d1da81fefe65e603f7d42b7f8a5` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:012d76ba05f3516cd05a429b15de6b539aee1d1da81fefe65e603f7d42b7f8a5` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (65 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (57 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+55 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+47 more in CI artifacts).
 <!-- versions:end -->
 
 ---
