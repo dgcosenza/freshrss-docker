@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-AGPL--3.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://github.com/FreshRSS/FreshRSS/blob/edge/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/freshrss-docker?logo=github)](https://github.com/dgcosenza/freshrss-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [FreshRSS](https://freshrss.org/) — lightweight self-hosted RSS/Atom feed aggregator on PHP 8.4 + Apache with SQLite, PostgreSQL, and MariaDB drivers. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/freshrss`), **
 | `<version>` (e.g. `1.31.0`) | Moving | Latest Debian 13 rebuild of that FreshRSS release. |
 | `1` | Moving | Latest verified FreshRSS 1.x build. |
 | `latest` | Moving | Latest verified FreshRSS build. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
