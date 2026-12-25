@@ -56,18 +56,25 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| FreshRSS | `1.31.0` |
+| FreshRSS | `1.31.1` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 201.0 MB, arm64: 193.6 MB` |
-| Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/freshrss@sha256:3fe66bd0bc02066dddb438c34fe4ac393826d10417226b6d461e259c8c97d4eb` |
-| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:3fe66bd0bc02066dddb438c34fe4ac393826d10417226b6d461e259c8c97d4eb` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:3fe66bd0bc02066dddb438c34fe4ac393826d10417226b6d461e259c8c97d4eb` |
+| Compressed size (per arch) | `amd64: 201.2 MB, arm64: 193.7 MB` |
+| Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` |
+| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (91 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (92 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+81 more in CI artifacts).
+**Recent upstream changes:**
+- [Milestone](https://github.com/FreshRSS/FreshRSS/milestones/1.31.1)
+- This is a large security and bug-oriented release complementing the previous 1.31.0 🎄
+- Our rolling-release channel (*edge*) is still recommended for faster security patches.
+- Feature highlights✨:
+- New feed kind to track plain-text file changes, diffing against previous content, with an extension for better diff algorithm
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+82 more in CI artifacts).
 <!-- versions:end -->
 
 ---

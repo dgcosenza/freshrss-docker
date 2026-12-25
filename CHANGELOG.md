@@ -4,6 +4,20 @@ All notable changes to `dgcosenza/freshrss` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [1.31.1] - 2026-12-25
+
+### Automated Daily Build
+- Verified components: FreshRSS `1.31.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - [Milestone](https://github.com/FreshRSS/FreshRSS/milestones/1.31.1)
+  - This is a large security and bug-oriented release complementing the previous 1.31.0 🎄
+  - Our rolling-release channel (*edge*) is still recommended for faster security patches.
+  - Feature highlights✨:
+  - New feed kind to track plain-text file changes, diffing against previous content, with an extension for better diff algorithm
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (92 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.31.0] - 2026-12-24
 
 ### Automated Daily Build
