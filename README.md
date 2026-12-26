@@ -60,21 +60,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 201.2 MB, arm64: 193.7 MB` |
-| Last verified build (UTC) | `2026-12-25` |
-| Published multi-arch digest | `dgcosenza/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` |
-| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:0dadbc4ae4c975281a2d205fbe2adecc7b18b09694278d9fb2cafb1e5f781f14` |
+| Last verified build (UTC) | `2026-12-26` |
+| Published multi-arch digest | `dgcosenza/freshrss@sha256:51992aa85c4df377b696578bc79accf69916093b3480b64efd849ad2d53c20c2` |
+| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:51992aa85c4df377b696578bc79accf69916093b3480b64efd849ad2d53c20c2` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:51992aa85c4df377b696578bc79accf69916093b3480b64efd849ad2d53c20c2` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (92 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (118 upstream-unfixed) |
 
-**Recent upstream changes:**
-- [Milestone](https://github.com/FreshRSS/FreshRSS/milestones/1.31.1)
-- This is a large security and bug-oriented release complementing the previous 1.31.0 🎄
-- Our rolling-release channel (*edge*) is still recommended for faster security patches.
-- Feature highlights✨:
-- New feed kind to track plain-text file changes, diffing against previous content, with an extension for better diff algorithm
-
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+82 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2013-7445`, `CVE-2019-19449`, `CVE-2019-19814`, `CVE-2021-3847`, `CVE-2021-3864`, `CVE-2024-21803`, `CVE-2024-58015`, `CVE-2025-69720`, `CVE-2026-0004`, `CVE-2026-113351` (+108 more in CI artifacts).
 <!-- versions:end -->
 
 ---
