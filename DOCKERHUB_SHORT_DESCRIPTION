@@ -1,1 +1,1 @@
-Hardened multi-arch FreshRSS RSS aggregator on Debian 13 + PHP 8.4 Apache (rootless, 0 CVEs).
+Self-hosted FreshRSS RSS/Atom news reader & feed aggregator. Rootless Debian 13 + PHP 8.4, 0 CVEs.
