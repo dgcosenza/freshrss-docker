@@ -62,10 +62,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 201.2 MB, arm64: 193.7 MB` |
-| Last verified build (UTC) | `2027-01-01` |
-| Published multi-arch digest | `dgcosenza/freshrss@sha256:106b53d7da982c10ea752840cbef8f7c2b5d88269d6d5711ae6f3f20c942da2e` |
-| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:106b53d7da982c10ea752840cbef8f7c2b5d88269d6d5711ae6f3f20c942da2e` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:106b53d7da982c10ea752840cbef8f7c2b5d88269d6d5711ae6f3f20c942da2e` |
+| Last verified build (UTC) | `2027-01-02` |
+| Published multi-arch digest | `dgcosenza/freshrss@sha256:7cb6a588fd3d68609b04a3dba10dac25537404de1467a304967faca742d9d122` |
+| GHCR mirror | `ghcr.io/dgcosenza/freshrss@sha256:7cb6a588fd3d68609b04a3dba10dac25537404de1467a304967faca742d9d122` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/freshrss@sha256:7cb6a588fd3d68609b04a3dba10dac25537404de1467a304967faca742d9d122` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (87 upstream-unfixed) |
 
